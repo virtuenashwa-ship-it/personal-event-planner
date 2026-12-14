@@ -1,16 +1,24 @@
-# React + Vite
+# Personal Event Planner
 
-This template provides a minimal setup to get React working in Vite with HMR and some Oxlint rules.
+An AI-enhanced React and Vite web application designed to help users schedule, view, and manage personal and professional events. Built with React Context API for state management, React Router for navigation, and an integrated AI Event Assistant following responsible AI practices.
 
-Currently, two official plugins are available:
+## Features
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+- **User Authentication:** Account registration and login with form validation (non-empty checks, valid email formatting, and minimum password length).
+- **Event Management (CRUD):** Create, view, edit, and delete events with details including event name, date, time, location, and description.
+- **AI Event Assistant:** Generates event descriptions, meeting agendas, and preparation checklists based on event details, complete with loading states, error handling, AI labeling, editable output before saving, and a responsible AI review notice.
+- **Navigation & Help Center:** Fixed top navigation header linking to Dashboard, Add Event, and Help, plus a dedicated Help page covering all workflows and responsible AI usage.
+- **Responsive Design:** Adapts cleanly across desktop, tablet, and mobile viewports.
 
-## React Compiler
+## Tech Stack
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+- **Frontend:** React, Vite, React Router (`react-router-dom`)
+- **State Management:** React Context API (`AuthContext`, `EventContext`)
+- **Styling:** Custom responsive CSS
+- **AI Integration:** OpenRouter Chat Completions API via `fetch()` with an automatic asynchronous simulated fallback
 
-## Expanding the Oxlint configuration
+## Installation & Running Locally
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and Oxlint's TypeScript related rules in your project.
+1. Navigate to the project directory:
+   ```bash
+   cd personal-event-planner
